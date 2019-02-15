@@ -4,6 +4,9 @@ Shasper is a Serenity/Ethereum 2.0 phrase 0 full node implementation by Parity T
 
 For testnet v0, we test the Casper FFG consensus, including block authoring, justification and finalization. Note that this is a subset of Serenity phrase 0. Many functionalities like committee, RANDAO, eth1 deposit, etc are either disabled or not implemented.
 
+* Casper FFG only with fixed validator set of 2.
+* Epoch length is 4, and minimal attestation inclusion delay is removed.
+
 To connect to this network, first build Shasper. Then run:
 
 ```
