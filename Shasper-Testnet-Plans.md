@@ -7,6 +7,8 @@ For testnet v0, we test the Casper FFG consensus, including block authoring, jus
 * Casper FFG only with fixed validator set of 2.
 * Epoch length is 4, and minimal attestation inclusion delay is removed.
 
+See [here](https://that.world/~source/shasper/) for current testnet status.
+
 To connect to this network, first build Shasper. Then run:
 
 ```
