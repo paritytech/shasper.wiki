@@ -9,7 +9,7 @@ See [here](https://that.world/~source/shasper/) for current testnet status.
 To connect to this network, first build Shasper. Then run:
 
 ```
-./shasper --chain short-lived --bootnodes /ip4/35.234.98.202/tcp/30333/p2p/QmYxfAN94xhrPFQKstpxGdJWNtn9ap9vVbJP6RzBv5k4Qr
+./shasper --chain short-lived --bootnodes /ip4/35.234.98.202/tcp/30333/p2p/QmYZKLwW3CFzWKXHmNKgN2NQT9WXes5UiP6Q9gqEV42gDA
 ```
 
 ### Testnet v0, 15.02.2019
@@ -19,8 +19,4 @@ For testnet v0, we test the Casper FFG consensus, including block authoring, jus
 * Casper FFG only with fixed validator set of 2.
 * Epoch length is 4, and minimal attestation inclusion delay is removed.
 
-To connect to this network, first build Shasper. Then run:
-
-```
-./shasper --chain short-lived --bootnodes /ip4/35.234.98.202/tcp/30333/p2p/QmYxfAN94xhrPFQKstpxGdJWNtn9ap9vVbJP6RzBv5k4Qr
-```
+Testnet v0 is stopped.
