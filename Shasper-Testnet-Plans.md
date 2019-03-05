@@ -6,7 +6,7 @@ Testnet v2 adds RANDAO and committee support, and now uses real slot numbers. Th
 
 See [here](https://that.world/~source/shasper/) for current testnet status.
 
-To connect to this network, first build Shasper. Then run:
+To connect to this network, first build Shasper using commit https://github.com/paritytech/shasper/pull/91/commits/c661bfcb35c7f485c0358420c39d428056ccb066. Then run:
 
 ```
 ./shasper --chain short-lived --bootnodes /ip4/35.234.98.202/tcp/30333/p2p/QmSV7hD24dDqkhx6L6GG4tkRViS41BiUWN5WTwrY61kzHq
