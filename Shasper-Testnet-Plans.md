@@ -1,16 +1,22 @@
 Shasper is a Serenity/Ethereum 2.0 phrase 0 full node implementation by Parity Technologies, built on top of the Substrate blockchain framework. To facilitate development and test our various aspects of our implementation, we create short-lived public testnets every week. The testnets are extremely short-lived, usually lasting only a few days. They will have their own validator setups, meaning it's usually not possible for you to author blocks. However, you can connect to the network while it's live, and watch blocks being authored and imported.
 
-### Testnet v1, 24.02.2019
+### Testnet v2, 05.03.2019
 
-Testnet v1 is mostly block import speed improvements. We are still only testing a subset of beacon chain implementation and the Casper FFG parameters haven't changed.
+Testnet v2 adds RANDAO and committee support, and now uses real slot numbers. The previous Casper FFG parameters haven't changed. Currently, all validators' RANDAO seed is being set to zero. This is only due to missing of configuration functionalities and RANDAO's reveals are being properly validated.
 
 See [here](https://that.world/~source/shasper/) for current testnet status.
 
 To connect to this network, first build Shasper. Then run:
 
 ```
-./shasper --chain short-lived --bootnodes /ip4/35.234.98.202/tcp/30333/p2p/QmYZKLwW3CFzWKXHmNKgN2NQT9WXes5UiP6Q9gqEV42gDA
+./shasper --chain short-lived --bootnodes /ip4/35.234.98.202/tcp/30333/p2p/QmSV7hD24dDqkhx6L6GG4tkRViS41BiUWN5WTwrY61kzHq
 ```
+
+### Testnet v1, 24.02.2019
+
+Testnet v1 is mostly block import speed improvements. We are still only testing a subset of beacon chain implementation and the Casper FFG parameters haven't changed.
+
+Testnet v1 is stopped.
 
 ### Testnet v0, 15.02.2019
 
