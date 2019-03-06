@@ -1,16 +1,20 @@
 Shasper is a Serenity/Ethereum 2.0 phrase 0 full node implementation by Parity Technologies, built on top of the Substrate blockchain framework. To facilitate development and test our various aspects of our implementation, we create short-lived public testnets every week. The testnets are extremely short-lived, usually lasting only a few days. They will have their own validator setups, meaning it's usually not possible for you to author blocks. However, you can connect to the network while it's live, and watch blocks being authored and imported.
 
-### Testnet v2, 05.03.2019
+### Testnet v3, 07.03.2019
 
-Testnet v2 adds RANDAO and committee support, and now uses real slot numbers. The previous Casper FFG parameters haven't changed. Currently, all validators' RANDAO seed is being set to zero. This is only due to missing of configuration functionalities and RANDAO's reveals are being properly validated.
+Testnet v3 fixes a finalization issue in testnet v2, and changed block time to 12s to avoid reorg in debug mode.
 
 See [here](https://that.world/~source/shasper/) for current testnet status.
 
-To connect to this network, first build Shasper using commit [c661bfcb35c7f485c0358420c39d428056ccb066](https://github.com/paritytech/shasper/pull/91/commits/c661bfcb35c7f485c0358420c39d428056ccb066). Then run:
+To connect to this network, first build Shasper using commit [ee73b9691a3ec8aa14b65aafbd890942fb727703](https://github.com/paritytech/shasper/tree/ee73b9691a3ec8aa14b65aafbd890942fb727703). Then run:
 
 ```
-./shasper --chain short-lived --bootnodes /ip4/35.234.98.202/tcp/30333/p2p/QmSV7hD24dDqkhx6L6GG4tkRViS41BiUWN5WTwrY61kzHq
+./shasper --chain short-lived --bootnodes /ip4/35.234.98.202/tcp/30333/p2p/QmZ5uVr5vFBDpCm5xfwfqQregzZZRjykeyeRSwQPc7YPGY
 ```
+
+### Testnet v2, 05.03.2019
+
+Testnet v2 adds RANDAO and committee support, and now uses real slot numbers. The previous Casper FFG parameters haven't changed. Currently, all validators' RANDAO seed is being set to zero. This is only due to missing of configuration functionalities and RANDAO's reveals are being properly validated.
 
 ### Testnet v1, 24.02.2019
 
